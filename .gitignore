@@ -1,0 +1,28 @@
+# Personal drawings, prepared datasets, caches, trained models, and generated art
+data/
+models/
+outputs/
+
+# Large model weight artifacts (safety net)
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+
+# Python / uv / tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# Logs & OS clutter
+*.log
+.DS_Store
+Thumbs.db
